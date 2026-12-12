@@ -1,1 +1,1 @@
-Welcome to the Store wiki!
+Welcome to the Fresh_store wiki!
